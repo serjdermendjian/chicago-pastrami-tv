@@ -1,5 +1,5 @@
 {
- "version": "c764d018b8d9",
+ "version": "83641d761f3c",
  "base": "https://raw.githubusercontent.com/serjdermendjian/chicago-pastrami-tv/main/",
  "items": [
   {
@@ -380,8 +380,8 @@
    "type": "photo",
    "file": "slides/catering.jpg",
    "seconds": 12,
-   "bytes": 621708,
-   "v": "97a0f2a7"
+   "bytes": 642875,
+   "v": "d35af77b"
   },
   {
    "type": "photo",
