@@ -1,5 +1,5 @@
 {
- "version": "83641d761f3c",
+ "version": "88f5a5889788",
  "base": "https://raw.githubusercontent.com/serjdermendjian/chicago-pastrami-tv/main/",
  "items": [
   {
@@ -65,8 +65,8 @@
    "still": "clips/house-burger.jpg",
    "seconds": 6.3,
    "stillBytes": 155384,
-   "bytes": 3206194,
-   "v": "7384e8d2"
+   "bytes": 2409362,
+   "v": "f13df20d"
   },
   {
    "type": "photo",
@@ -95,8 +95,8 @@
    "still": "clips/falafel-wrap.jpg",
    "seconds": 5.3,
    "stillBytes": 349486,
-   "bytes": 3215143,
-   "v": "6f1210f9"
+   "bytes": 2419969,
+   "v": "a6387f9d"
   },
   {
    "type": "photo",
@@ -133,8 +133,8 @@
    "still": "clips/cheesesteak.jpg",
    "seconds": 4.5,
    "stillBytes": 136796,
-   "bytes": 3141819,
-   "v": "7fdf14ad"
+   "bytes": 2457960,
+   "v": "a34eb33f"
   },
   {
    "type": "photo",
@@ -149,6 +149,15 @@
    "seconds": 6,
    "bytes": 365545,
    "v": "b67785b5"
+  },
+  {
+   "type": "video",
+   "file": "clips/reuben-3.mp4",
+   "still": "clips/reuben-3.jpg",
+   "seconds": 3.9,
+   "bytes": 2397941,
+   "stillBytes": 93326,
+   "v": "444b8536"
   },
   {
    "type": "photo",
@@ -172,8 +181,8 @@
    "still": "clips/syrian-coffee.jpg",
    "seconds": 6.9,
    "stillBytes": 99982,
-   "bytes": 3268053,
-   "v": "15c953c6"
+   "bytes": 2455370,
+   "v": "d2031921"
   },
   {
    "type": "photo",
@@ -206,6 +215,13 @@
   },
   {
    "type": "photo",
+   "file": "slides/greek-salad-2.jpg",
+   "seconds": 6,
+   "bytes": 471499,
+   "v": "3df572f0"
+  },
+  {
+   "type": "photo",
    "file": "slides/falafel-plate.jpg",
    "seconds": 7,
    "bytes": 322574,
@@ -217,8 +233,8 @@
    "still": "clips/italian-beef.jpg",
    "seconds": 6.4,
    "stillBytes": 114720,
-   "bytes": 3219118,
-   "v": "ee310b4e"
+   "bytes": 2434051,
+   "v": "95b63938"
   },
   {
    "type": "photo",
@@ -292,8 +308,8 @@
    "still": "clips/baklava.jpg",
    "seconds": 6.4,
    "stillBytes": 222338,
-   "bytes": 3189585,
-   "v": "9bc28995"
+   "bytes": 2403693,
+   "v": "973ffff9"
   },
   {
    "type": "photo",
@@ -322,8 +338,15 @@
    "still": "clips/meatball.jpg",
    "seconds": 7.7,
    "stillBytes": 154517,
-   "bytes": 3184150,
-   "v": "063ea48b"
+   "bytes": 2408152,
+   "v": "528439b5"
+  },
+  {
+   "type": "photo",
+   "file": "slides/cheesesteak-6.jpg",
+   "seconds": 6,
+   "bytes": 368596,
+   "v": "443c6a1d"
   },
   {
    "type": "photo",
@@ -331,6 +354,20 @@
    "seconds": 9,
    "bytes": 354683,
    "v": "4b3526d9"
+  },
+  {
+   "type": "photo",
+   "file": "slides/classic-chicago-2.jpg",
+   "seconds": 6,
+   "bytes": 331280,
+   "v": "4acf0ea0"
+  },
+  {
+   "type": "photo",
+   "file": "slides/catering-6126.jpg",
+   "seconds": 6,
+   "bytes": 371173,
+   "v": "e87cee13"
   },
   {
    "type": "photo",
@@ -352,8 +389,8 @@
    "still": "clips/fries.jpg",
    "seconds": 5.0,
    "stillBytes": 109677,
-   "bytes": 3275701,
-   "v": "b00dce65"
+   "bytes": 2459934,
+   "v": "5964fc55"
   },
   {
    "type": "photo",
@@ -371,10 +408,45 @@
   },
   {
    "type": "photo",
+   "file": "slides/reuben-2.jpg",
+   "seconds": 6,
+   "bytes": 315140,
+   "v": "e7de6d00"
+  },
+  {
+   "type": "photo",
    "file": "slides/party-3.jpg",
    "seconds": 6,
    "bytes": 430605,
    "v": "5a45133a"
+  },
+  {
+   "type": "photo",
+   "file": "slides/falafel-salad-2.jpg",
+   "seconds": 6,
+   "bytes": 459545,
+   "v": "d73a00cd"
+  },
+  {
+   "type": "photo",
+   "file": "slides/mac-cheese-bites-2.jpg",
+   "seconds": 6,
+   "bytes": 441438,
+   "v": "19e05e6b"
+  },
+  {
+   "type": "photo",
+   "file": "slides/cheesesteak-5.jpg",
+   "seconds": 6,
+   "bytes": 291018,
+   "v": "4fdb1a88"
+  },
+  {
+   "type": "photo",
+   "file": "slides/chili-dog-2.jpg",
+   "seconds": 6,
+   "bytes": 253945,
+   "v": "0406fa88"
   },
   {
    "type": "photo",
@@ -396,8 +468,15 @@
    "still": "clips/classic-chicago.jpg",
    "seconds": 7.8,
    "stillBytes": 126644,
-   "bytes": 3207113,
-   "v": "3308a3b4"
+   "bytes": 2410110,
+   "v": "3815ca8a"
+  },
+  {
+   "type": "photo",
+   "file": "slides/damascus-ice-cream-3.jpg",
+   "seconds": 6,
+   "bytes": 222918,
+   "v": "20f79755"
   },
   {
    "type": "photo",
@@ -415,10 +494,103 @@
   },
   {
    "type": "photo",
+   "file": "slides/armenian-pastrami-per-lb-2.jpg",
+   "seconds": 6,
+   "bytes": 521693,
+   "v": "9f292f99"
+  },
+  {
+   "type": "photo",
+   "file": "slides/the-dip-2.jpg",
+   "seconds": 6,
+   "bytes": 250080,
+   "v": "6378e0ec"
+  },
+  {
+   "type": "photo",
+   "file": "slides/bbq-chicken-2.jpg",
+   "seconds": 6,
+   "bytes": 329584,
+   "v": "4b927168"
+  },
+  {
+   "type": "photo",
+   "file": "slides/meatball-2.jpg",
+   "seconds": 6,
+   "bytes": 300330,
+   "v": "0b872cd8"
+  },
+  {
+   "type": "video",
+   "file": "clips/marinara-2.mp4",
+   "still": "clips/marinara-2.jpg",
+   "seconds": 3.2,
+   "bytes": 2275072,
+   "stillBytes": 126111,
+   "v": "4aeb744d"
+  },
+  {
+   "type": "photo",
+   "file": "slides/garlic-aioli-fries-2.jpg",
+   "seconds": 6,
+   "bytes": 355198,
+   "v": "e3c60747"
+  },
+  {
+   "type": "photo",
+   "file": "slides/chili-cup-2.jpg",
+   "seconds": 6,
+   "bytes": 248400,
+   "v": "64b689c6"
+  },
+  {
+   "type": "photo",
+   "file": "slides/grilled-cheese-2.jpg",
+   "seconds": 6,
+   "bytes": 301747,
+   "v": "443d7db2"
+  },
+  {
+   "type": "photo",
+   "file": "slides/soujouk-2.jpg",
+   "seconds": 6,
+   "bytes": 287780,
+   "v": "aaaecb5f"
+  },
+  {
+   "type": "photo",
+   "file": "slides/baklava-3.jpg",
+   "seconds": 6,
+   "bytes": 329262,
+   "v": "1315a65a"
+  },
+  {
+   "type": "photo",
+   "file": "slides/chicago-dog-2.jpg",
+   "seconds": 6,
+   "bytes": 246848,
+   "v": "a1a74ecd"
+  },
+  {
+   "type": "photo",
+   "file": "slides/beef-shawarma-plate-2.jpg",
+   "seconds": 6,
+   "bytes": 465866,
+   "v": "6f465b2a"
+  },
+  {
+   "type": "photo",
    "file": "slides/catering-4589.jpg",
    "seconds": 6,
    "bytes": 336368,
    "v": "e8d14af6"
+  },
+  {
+   "type": "photo",
+   "file": "slides/chicken-tenders-2.jpg",
+   "seconds": 6,
+   "bytes": 349529,
+   "v": "e066c27f"
   },
   {
    "type": "video",
@@ -426,8 +598,15 @@
    "still": "clips/reuben.jpg",
    "seconds": 7.0,
    "stillBytes": 122451,
-   "bytes": 3206325,
-   "v": "4acb2a0d"
+   "bytes": 2422237,
+   "v": "8ca0d37b"
+  },
+  {
+   "type": "photo",
+   "file": "slides/gyro-plate-3.jpg",
+   "seconds": 6,
+   "bytes": 341010,
+   "v": "3f230d41"
   },
   {
    "type": "photo",
@@ -435,6 +614,13 @@
    "seconds": 7,
    "bytes": 450558,
    "v": "588f454f"
+  },
+  {
+   "type": "photo",
+   "file": "slides/homemade-falafel-2.jpg",
+   "seconds": 6,
+   "bytes": 331226,
+   "v": "2597a989"
   },
   {
    "type": "photo",
@@ -449,6 +635,15 @@
    "seconds": 7,
    "bytes": 350690,
    "v": "288e865b"
+  },
+  {
+   "type": "video",
+   "file": "clips/house-burger-3.mp4",
+   "still": "clips/house-burger-3.jpg",
+   "seconds": 4.8,
+   "bytes": 2387154,
+   "stillBytes": 119306,
+   "v": "165da8dd"
   },
   {
    "type": "photo",
@@ -470,8 +665,8 @@
    "still": "clips/damascus-ice-cream.jpg",
    "seconds": 7.9,
    "stillBytes": 109921,
-   "bytes": 3202476,
-   "v": "bd390816"
+   "bytes": 2408469,
+   "v": "ab7ab46a"
   },
   {
    "type": "photo",
@@ -486,6 +681,22 @@
    "seconds": 14,
    "bytes": 303442,
    "v": "0fbb904e"
+  },
+  {
+   "type": "video",
+   "file": "clips/classic-chicago-2.mp4",
+   "still": "clips/classic-chicago-2.jpg",
+   "seconds": 3.1,
+   "bytes": 2152046,
+   "stillBytes": 105395,
+   "v": "b5743cc4"
+  },
+  {
+   "type": "photo",
+   "file": "slides/reuben-3.jpg",
+   "seconds": 6,
+   "bytes": 366478,
+   "v": "eea75077"
   },
   {
    "type": "photo",
@@ -508,6 +719,15 @@
    "seconds": 7,
    "bytes": 313525,
    "v": "e7fe23b2"
+  },
+  {
+   "type": "video",
+   "file": "clips/meatball-2.mp4",
+   "still": "clips/meatball-2.jpg",
+   "seconds": 3.0,
+   "bytes": 2130137,
+   "stillBytes": 123536,
+   "v": "f9db0cc7"
   },
   {
    "type": "photo",
@@ -536,8 +756,8 @@
    "still": "clips/house-burger-2.jpg",
    "seconds": 4.7,
    "stillBytes": 148766,
-   "bytes": 3218904,
-   "v": "e16a2996"
+   "bytes": 2427145,
+   "v": "8ef73fc8"
   },
   {
    "type": "photo",
@@ -566,8 +786,8 @@
    "still": "clips/pastrami-grill.jpg",
    "seconds": 3.9,
    "stillBytes": 164245,
-   "bytes": 2700831,
-   "v": "a0e48929"
+   "bytes": 2455934,
+   "v": "ffa08958"
   },
   {
    "type": "photo",
@@ -610,8 +830,8 @@
    "still": "clips/cheesesteak-2.jpg",
    "seconds": 5.7,
    "stillBytes": 164857,
-   "bytes": 3228818,
-   "v": "3b3384d4"
+   "bytes": 2431012,
+   "v": "a5980e52"
   },
   {
    "type": "photo",
@@ -664,8 +884,8 @@
    "still": "clips/reuben-2.jpg",
    "seconds": 8.2,
    "stillBytes": 126033,
-   "bytes": 3214598,
-   "v": "0fa5f230"
+   "bytes": 2432768,
+   "v": "65687440"
   },
   {
    "type": "photo",
@@ -745,6 +965,15 @@
    "v": "7dc1adf8"
   },
   {
+   "type": "video",
+   "file": "clips/syrian-coffee-2.mp4",
+   "still": "clips/syrian-coffee-2.jpg",
+   "seconds": 5.5,
+   "bytes": 2431363,
+   "stillBytes": 111404,
+   "v": "3dfa0b1a"
+  },
+  {
    "type": "photo",
    "file": "slides/gyro-sandwich.jpg",
    "seconds": 7,
@@ -806,6 +1035,15 @@
    "seconds": 7,
    "bytes": 238311,
    "v": "b8458d21"
+  },
+  {
+   "type": "video",
+   "file": "clips/cheesesteak-3.mp4",
+   "still": "clips/cheesesteak-3.jpg",
+   "seconds": 4.4,
+   "bytes": 2377072,
+   "stillBytes": 100561,
+   "v": "b0a1cbad"
   },
   {
    "type": "photo",
